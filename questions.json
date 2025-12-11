@@ -1,0 +1,28 @@
+{
+  "heading": "G9NZ_Structure Of The Cell",
+  "topics": [
+    {
+      "heading": "Structure Of The Cell",
+      "questions": [
+        {
+          "questionNo": 1,
+          "question": "What is a cell membrane? Describe its main functions?",
+           "text_area": "",
+          "answer": ["<b>Cell membrane:</b> The cell membrane, also known as the plasma membrane, is a thin, transparent, and flexible layer that surrounds the protoplasm of all cells. A cell membrane is made up of proteins, lipids, and carbohydrates.<br><b>The cell membrane is universal, meaning it is found in all living organisms except viruses.</b><br><br><b>Functions of Cell membrane:</b> <ul><li>It contains receptor proteins that help the cell communicate and respond to signals from other cells. This allows cells to coordinate and work together effectively.</li><li>The cell membrane acts as a selectively permeable barrier, which means it allows only required substances to enter or leave the cell while blocking harmful or unnecessary materials.</li></ul>"]
+        },
+        {
+          "questionNo": 2,
+          "question": "Explain how water is transported in a cell through the cell membrane. Also, describe what happens to a cell when it is placed in:<br>(a) A hypotonic solution<br>(b) A hypertonic solution<br>(c) An isotonic solution",
+          "text_area": "",
+          "answer": ["Water moves in and out of the cell through the cell membrane by a process called Osmosis, which is a special type of diffusion.<br>(a) When a cell is placed in a medium where the water concentration is higher than inside the cell (meaning the outside solution is very dilute), water enters the cell by osmosis. Such a solution is called a hypotonic solution.Although water can move across the cell membrane in both directions, more water enters the cell than leaves. As a result, the cell swells up like a balloon and may even burst in extreme cases.<b>This phenomenon is known as Endosmosis.</b><br><br>(b) When a cell is placed in a medium where the water concentration is lower outside than inside the cell (meaning the outside solution is concentrated), water moves out of the cell by osmosis. Such a solution is called a hypertonic solution. As more water leaves the cell than enters, the cell shrinks. In animal cells, this process is called crenation, and in plant cells, it is called plasmolysis. <b>This phenomenon is known as Exosmosis.</b><br><br>(c) When a cell is placed in a medium where the concentration of water is the same inside and outside the cell, there is no net movement of water. Such a solution is called an isotonic solution. Water still moves in and out of the cell freely, but an equal amount enters and leaves. As a result, the cell retains its normal shape and size. There is no swelling or shrinking."]
+        },
+        {
+          "questionNo": 3,
+          "question": "Name the following types of cells:<br>(a) Largest cell in the human body: ____________<br>(b) Smallest cell in the human body: ____________<br>(c) Longest cell in the human body: ____________<br>(d) Largest cell in the world: ____________<br>(e) Smallest living cell in the world: ____________<br><i><b>Hint:</b> Nerve cell, Ovum, Sperm, Ostrich egg, and Mycoplasm</i>",
+           "text_area": "",
+          "answer": ["(a) Largest cell in the human body: <b>_Ovum_</b><br>(b) Smallest cell in the human body: <b>_Sperm_</b><br>(c) Longest cell in the human body: <b>_Nerve_cell_</b><br>(d) Largest cell in the world: <b>_Ostrich egg__</b><br>(e) Smallest living cell in the world: <b>__Mycoplasm__</b>"]
+        }
+      ]
+    }
+  ]
+}
